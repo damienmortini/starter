@@ -1,5 +1,6 @@
 #!/bin/sh
-# Strip agent attribution trailers from the message before the commit is written.
+# Strip agent attribution trailers from the message before the commit is written, and say
+# on stderr which lines went.
 #
 # Not a lint that asks nicely: the `git` an agent runs may be a wrapper that appends a
 # trailer such as `Assisted-By: <tool>/<uuid>` *after* the author's message is composed.
@@ -13,5 +14,8 @@
 #
 # Enabled by the `prepare` script, which points core.hooksPath here on every install.
 
-grep -viE '^(Assisted-By|Co-Authored-By|Claude-Session|Generated-With|Generated-By):' "$1" > "$1.stripped" \
-  && mv "$1.stripped" "$1"
+pattern='^(Assisted-By|Co-Authored-By|Claude-Session|Generated-With|Generated-By):'
+grep -iE "$pattern" "$1" | sed 's/^/commit-msg: removed attribution trailer: /' >&2
+# Exit 1 is grep selecting nothing: a message of trailers alone, which empties and so aborts.
+grep -viE "$pattern" "$1" > "$1.stripped"
+[ $? -le 1 ] && mv "$1.stripped" "$1"

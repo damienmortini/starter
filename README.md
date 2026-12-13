@@ -68,7 +68,8 @@ Pushing to `main` builds the packages and publishes the whole repository to GitH
 
 `pnpm install` points `core.hooksPath` at `hooks/`:
 
-- `commit-msg` strips agent attribution trailers, which are permanent once a commit is pushed.
+- `commit-msg` strips agent attribution trailers, which are permanent once a commit is pushed,
+  and prints each line it removed.
 - `pre-push` runs a prose checker if one is configured, so nothing meant to stay local is
   published by accident:
 
