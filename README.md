@@ -61,9 +61,10 @@ TypeScript 7.1.
 
 ## Deployment
 
-Nothing is deployed on a push. The page works from any static host: run `pnpm install` and
-`pnpm run build`, then publish `index.html`, `packages/` and `node_modules/` together — the
-import map in `index.html` resolves against the last two.
+Nothing is deployed on a push. The page works from any static host that serves
+`node_modules/`, a folder some hosts skip on upload: run `pnpm install` and `pnpm run build`,
+then publish `index.html`, `packages/` and `node_modules/` together — the import map in
+`index.html` resolves against the last two.
 
 ## Git hooks
 
