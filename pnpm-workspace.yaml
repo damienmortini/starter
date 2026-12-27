@@ -6,7 +6,7 @@ packages:
   - "packages/**"
 minimumReleaseAgeExclude:
   - '@damienmortini/typescript-config@0.0.20'
-  - '@damienmortini/server@3.2.4'
+  - '@damienmortini/server@4.0.0'
 # The published eslint-config pins an ESLint whose minimatch 10 has no patched release.
 overrides:
   'minimatch@>=7.0.0 <11.0.10': '^11.0.10'

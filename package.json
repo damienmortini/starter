@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@damienmortini/eslint-config": "^0.0.32",
-    "@damienmortini/server": "^3.2.4",
+    "@damienmortini/server": "^4.0.0",
     "@damienmortini/typescript-config": "^0.0.20",
     "eslint": "^10.17.0",
     "syncpack": "^15.3.3",
