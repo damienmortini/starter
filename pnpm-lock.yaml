@@ -19,8 +19,8 @@ importers:
         specifier: ^0.0.32
         version: 0.0.32
       '@damienmortini/server':
-        specifier: ^2.1.0
-        version: 2.1.0
+        specifier: ^3.2.4
+        version: 3.2.4
       '@damienmortini/typescript-config':
         specifier: ^0.0.20
         version: 0.0.20
@@ -55,8 +55,8 @@ packages:
   '@damienmortini/eslint-config@0.0.32':
     resolution: {integrity: sha512-3muAabmzAX8fF0034lZJN6uzosG5RO4GBceCoyTSuxCCt9UsyYyVfUaR9UVHEVQkXA0LSn3j+FbiJR5mS4Zmow==}
 
-  '@damienmortini/server@2.1.0':
-    resolution: {integrity: sha512-SCy8eq8zGaR1hsqKSvrqO2FtfHu1dXdE7jwfNPe36LUGrdnq8rv0irVk3g3rOJ88XHGWK6HNFXYYUBZzO8bVVQ==}
+  '@damienmortini/server@3.2.4':
+    resolution: {integrity: sha512-rqxlAiGN/a2vV1v/BpO7os6x4jN4uJhqj6tBNy823inNmFJ0iClMCOAsEfpuYy8qAqHFKW/L41Zrhy7hvFmmsQ==}
     hasBin: true
 
   '@damienmortini/typescript-config@0.0.20':
@@ -1001,7 +1001,7 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@damienmortini/server@2.1.0':
+  '@damienmortini/server@3.2.4':
     dependencies:
       chokidar: 5.0.0
       get-port: 7.2.0
